@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="CareSync">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g fill="#ffffff" fill-opacity="0.06">
+    <circle cx="1120" cy="120" r="220"/>
+    <circle cx="160" cy="640" r="260"/>
+  </g>
+  <text x="640" y="345" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="96" font-weight="700" fill="#ffffff">CareSync</text>
+  <text x="640" y="425" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" fill="#ffffff" fill-opacity="0.8">Smart Medicine Reminder App</text>
+</svg>

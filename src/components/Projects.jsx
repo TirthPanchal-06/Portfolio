@@ -5,19 +5,35 @@ import { FaGithub } from 'react-icons/fa';
 
 const projects = [
   {
-    title: "Bill Flow",
-    description: "A robust mobile application built with Flutter to streamline billing and management processes. It features real-time data synchronization, intuitive UI/UX, and comprehensive reporting capabilities for small businesses.",
-    image: "/certificate/Billflow.png",
-    tags: ["Flutter", "Dart", "Firebase", "State Management"],
-    github: "https://github.com/TirthPanchal-06/BillFlow",
+    title: "SatinoStitch",
+    description: "A full-stack fashion e-commerce platform for ethnic and western wear, with a customer storefront (product galleries, size and colour selection, wishlist, shopping bag, orders) and a secured admin dashboard for products, inventory, orders and sales analytics.",
+    image: "/certificate/satinostitch.jpg",
+    tags: ["Node.js", "Express.js", "PostgreSQL", "JavaScript", "HTML5 / CSS3", "JWT Auth"],
+    github: "https://github.com/TirthPanchal-06/SatinoStitch",
     live: ""
   },
   {
-    title: "Car Maintenance System",
-    description: "A comprehensive vehicle service management system for auto repair shops to handle customer bookings, track maintenance history, manage inventory, and generate service invoices efficiently.",
-    image: "/certificate/car_maint.avif",
-    tags: ["Django", "Python", "PostgreSQL", "Bootstrap"],
-    github: "https://github.com/TirthPanchal-06/CarMaintenanceSystem",
+    title: "VendSphere",
+    description: "A multi-tenant SaaS for vendor and procurement management that covers purchase requisitions, multi-level approvals, RFQ bidding, purchase orders and automated supplier scorecards, with role-based access and a separate PostgreSQL schema per company.",
+    image: "/certificate/vendsphere.svg",
+    tags: ["React.js", "Vite", "Node.js", "Express.js", "PostgreSQL", "JWT Auth"],
+    github: "https://github.com/TirthPanchal-06/VendSphere-Vendor-Procurement-Management-System",
+    live: ""
+  },
+  {
+    title: "CareSync – Medicine Reminder",
+    description: "A full-stack mobile app that helps users stay on top of their medications with scheduled reminders, health vitals tracking, family profiles and offline sync, plus an OCR prescription scanner and an AI medicine assistant.",
+    image: "/certificate/caresync.svg",
+    tags: ["Flutter", "Dart", "Node.js", "Express.js", "MongoDB", "Gemini API"],
+    github: "https://github.com/TirthPanchal-06/Medicine-Reminder-App",
+    live: ""
+  },
+  {
+    title: "Bill Flow",
+    description: "A Flutter invoice billing app for small businesses to manage customers and products, generate invoices, export them as PDFs and share them over WhatsApp, backed by Firebase authentication and Cloud Firestore.",
+    image: "/certificate/Billflow.png",
+    tags: ["Flutter", "Dart", "Firebase", "Riverpod"],
+    github: "https://github.com/TirthPanchal-06/BillFlow",
     live: ""
   }
 ];
@@ -70,9 +86,11 @@ const Projects = () => {
                   <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm font-semibold px-4 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
                     <FaGithub size={18} /> Source Code
                   </a>
-                  <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm font-semibold px-4 py-2 rounded-lg bg-primary-50 dark:bg-primary-900/30 text-primary-600 dark:text-primary-400 hover:bg-primary-100 dark:hover:bg-primary-900/50 transition-colors ml-auto">
-                    Live Demo <ExternalLink size={16} />
-                  </a>
+                  {project.live && (
+                    <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm font-semibold px-4 py-2 rounded-lg bg-primary-50 dark:bg-primary-900/30 text-primary-600 dark:text-primary-400 hover:bg-primary-100 dark:hover:bg-primary-900/50 transition-colors ml-auto">
+                      Live Demo <ExternalLink size={16} />
+                    </a>
+                  )}
                 </div>
               </div>
             </motion.div>

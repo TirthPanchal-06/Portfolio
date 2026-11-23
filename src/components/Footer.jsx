@@ -1,4 +1,3 @@
-import { AlignCenter, Heart } from 'lucide-react';
 import { FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
 
 const Footer = () => {

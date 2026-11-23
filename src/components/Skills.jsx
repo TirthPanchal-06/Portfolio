@@ -1,16 +1,16 @@
 import { motion } from 'framer-motion';
 import SectionTitle from './ui/SectionTitle';
 import {
-  FaReact, FaAngular, FaHtml5, FaCss3Alt, FaSass, FaJsSquare, 
-  FaNodeJs, FaPython, FaDocker, FaGithub, FaFigma, FaLinux, FaAws, FaDatabase, FaCode 
+  FaReact, FaAngular, FaHtml5, FaSass, FaJsSquare, 
+  FaNodeJs, FaPython, FaDocker, FaGithub, FaFigma, FaLinux, FaAws, FaCode 
 } from 'react-icons/fa';
 import { 
   SiNextdotjs, SiTypescript, SiTailwindcss, SiFramer, SiRedux, 
   SiExpress, SiDjango, SiFirebase, SiGraphql, SiMongodb, SiPostgresql, 
   SiMysql, SiSupabase, SiVercel, SiNetlify, SiFlutter, SiDart, 
-  SiPostman, SiGithubactions, SiJsonwebtokens
+  SiPostman, SiGithubactions, SiJsonwebtokens, SiGooglegemini
 } from 'react-icons/si';
-import { TbApi, TbDeviceMobile } from 'react-icons/tb';
+import { TbApi, TbDeviceMobile, TbStack2 } from 'react-icons/tb';
 
 const skillCategories = [
   {
@@ -39,6 +39,7 @@ const skillCategories = [
       { name: "JWT Auth", icon: <SiJsonwebtokens className="text-[#000000] dark:text-white" />, level: 85 },
       { name: "Firebase", icon: <SiFirebase className="text-[#FFCA28]" />, level: 80 },
       { name: "GraphQL", icon: <SiGraphql className="text-[#E10098]" />, level: 70 },
+      { name: "Gemini API", icon: <SiGooglegemini className="text-[#8E75B2]" />, level: 70 },
     ]
   },
   {
@@ -59,6 +60,7 @@ const skillCategories = [
       { name: "Flutter", icon: <SiFlutter className="text-[#02569B]" />, level: 85 },
       { name: "Dart", icon: <SiDart className="text-[#0175C2]" />, level: 80 },
       { name: "Firebase Integration", icon: <SiFirebase className="text-[#FFCA28]" />, level: 85 },
+      { name: "Riverpod", icon: <TbStack2 className="text-[#0175C2]" />, level: 75 },
       { name: "Responsive UI", icon: <TbDeviceMobile className="text-violet-500" />, level: 90 },
     ]
   },
