@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import SectionTitle from './ui/SectionTitle';
 import {
   FaReact, FaAngular, FaHtml5, FaSass, FaJsSquare,
-  FaNodeJs, FaPython, FaDocker, FaGithub, FaFigma, FaLinux, FaAws, FaCode
+  FaNodeJs, FaPython, FaDocker, FaGithub, FaAws, FaCode
 } from 'react-icons/fa';
 import { 
   SiNextdotjs, SiTypescript, SiTailwindcss, SiFramer, SiRedux, 
@@ -69,8 +69,6 @@ const skillCategories = [
       { name: "Docker", icon: <FaDocker className="text-[#2496ED]" />, level: 70 },
       { name: "Postman", icon: <SiPostman className="text-[#FF6C37]" />, level: 85 },
       { name: "VS Code", icon: <FaCode className="text-[#007ACC]" />, level: 95 },
-      { name: "Figma", icon: <FaFigma className="text-[#F24E1E]" />, level: 80 },
-      { name: "Linux", icon: <FaLinux className="text-slate-800 dark:text-white" />, level: 75 },
       { name: "GitHub Actions", icon: <SiGithubactions className="text-[#2088FF]" />, level: 65 },
     ]
   }
