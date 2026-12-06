@@ -11,7 +11,7 @@ const Hero = () => (
           Tirth Panchal
         </h1>
         <p className="mt-6 max-w-lg text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-          I build web and mobile apps, from billing tools in Flutter to service management software in Django.
+          I build web and mobile apps for procurement, online retail, and everyday health management.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="#projects" className="inline-flex items-center gap-2 rounded-md bg-primary-700 px-5 py-3 font-medium text-white hover:bg-primary-800 dark:bg-primary-300 dark:text-primary-950 dark:hover:bg-primary-200">
