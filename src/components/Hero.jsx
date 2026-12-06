@@ -23,32 +23,36 @@ const Hero = () => (
         </div>
         <p className="mt-6 text-sm text-slate-600 dark:text-slate-400">Open to internships and developer roles</p>
       </div>
-      <figure className="group relative isolate mr-3 mb-3 w-[calc(100%-0.75rem)] max-w-sm justify-self-center md:justify-self-end">
+      <figure className="group relative isolate aspect-square w-full max-w-md justify-self-center md:justify-self-end">
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 translate-x-3 translate-y-3 rounded-[2.25rem_0.75rem_2.25rem_0.75rem] border border-primary-600/50 bg-primary-100 dark:border-primary-400/50 dark:bg-primary-950"
+          className="absolute inset-y-[9%] right-0 w-[57%] rounded-tl-[48%] rounded-br-[48%] bg-[#6a3546] dark:bg-[#8a5364]"
         />
-        <div className="overflow-hidden rounded-[2.25rem_0.75rem_2.25rem_0.75rem] bg-primary-950 ring-1 ring-inset ring-white/15">
+        <div
+          aria-hidden="true"
+          className="absolute bottom-[4%] left-[6%] aspect-square w-[33%] rounded-full bg-[repeating-linear-gradient(135deg,transparent_0_5px,currentColor_5px_6px)] text-primary-600/55 dark:text-primary-300/55"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute left-[2%] top-[1%] aspect-square w-[82%] rounded-full border border-primary-700/60 dark:border-primary-300/70"
+        />
+        <div className="absolute left-[7%] top-[6%] aspect-square w-[82%] overflow-hidden rounded-full bg-[#3b2928] ring-4 ring-[#f8f7f3] dark:ring-[#191d1b]">
           <img
             src="/certificate/logoimage.jpeg"
             alt="Tirth Panchal"
             width={720}
             height={630}
             fetchPriority="high"
-            className="aspect-[5/6] w-full object-cover object-[48%_35%] saturate-[0.85] contrast-[1.04] motion-safe:transition-[transform,filter] motion-safe:duration-500 motion-safe:ease-out [@media(hover:hover)]:group-hover:saturate-100 motion-safe:[@media(hover:hover)]:group-hover:scale-[1.04]"
+            className="h-full w-full object-cover object-[45%_30%] contrast-[1.08] saturate-[0.82] motion-safe:transition-[transform,filter] motion-safe:duration-500 [@media(hover:hover)]:group-hover:saturate-100 motion-safe:[@media(hover:hover)]:group-hover:scale-[1.05]"
           />
         </div>
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 rounded-b-[2.25rem_0.75rem] bg-gradient-to-t from-primary-950/50 to-transparent"
+          className="absolute bottom-[13%] right-[4%] aspect-square w-[15%] rounded-full border border-[#f1d8bd]"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute right-3.5 top-3.5 size-8 border-r border-t border-white/75"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute bottom-3.5 left-3.5 size-8 border-b border-l border-white/75"
+          className="absolute bottom-[18.5%] right-[9.5%] aspect-square w-[4%] rounded-full bg-[#f1d8bd]"
         />
       </figure>
     </div>
