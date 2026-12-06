@@ -1,3 +1,4 @@
+import { MotionConfig } from 'framer-motion';
 import { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -25,19 +26,19 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen transition-colors duration-300">
+    <MotionConfig reducedMotion="user">
       <Navbar darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
       <main>
         <Hero />
+        <Projects />
         <About />
         <Skills />
         <Education />
-        <Projects />
         <Certifications />
         <Contact />
       </main>
       <Footer />
-    </div>
+    </MotionConfig>
   );
 }
 

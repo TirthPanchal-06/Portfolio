@@ -19,7 +19,7 @@ const educations = [
 
 const Education = () => {
   return (
-    <section id="education" className="py-20 bg-slate-50 dark:bg-slate-950">
+    <section id="education" className="py-16 md:py-20">
       <div className="container mx-auto px-6 md:px-12">
         <SectionTitle title="Academic Background" subtitle="My educational journey and qualifications." />
 
@@ -31,7 +31,7 @@ const Education = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="glass-card p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start"
+              className="surface p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start"
             >
               <div className="p-4 rounded-xl bg-violet-100 dark:bg-violet-900/30 text-violet-600 dark:text-violet-400 shrink-0">
                 <GraduationCap size={32} />

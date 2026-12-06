@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
 import SectionTitle from './ui/SectionTitle';
 import {
-  FaReact, FaAngular, FaHtml5, FaCss3Alt, FaSass, FaJsSquare, 
-  FaNodeJs, FaPython, FaDocker, FaGithub, FaFigma, FaLinux, FaAws, FaDatabase, FaCode 
+  FaReact, FaAngular, FaHtml5, FaSass, FaJsSquare,
+  FaNodeJs, FaPython, FaDocker, FaGithub, FaFigma, FaLinux, FaAws, FaCode
 } from 'react-icons/fa';
 import { 
   SiNextdotjs, SiTypescript, SiTailwindcss, SiFramer, SiRedux, 
@@ -78,7 +78,7 @@ const skillCategories = [
 
 const Skills = () => {
   return (
-    <section id="skills" className="py-20 bg-slate-50 dark:bg-slate-950 overflow-hidden">
+    <section id="skills" className="py-16 md:py-20 overflow-hidden">
       <div className="container mx-auto px-6 md:px-12">
         <SectionTitle 
           title="Technical Expertise" 
@@ -93,13 +93,12 @@ const Skills = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.6, delay: idx * 0.1, type: "spring", stiffness: 50 }}
-              className="glass-card p-6 md:p-8 relative group overflow-hidden hover:shadow-2xl hover:shadow-primary-500/10 transition-all duration-500 border border-slate-200 dark:border-slate-800 hover:border-primary-500/30"
+              className="surface p-6 md:p-8 relative group overflow-hidden hover:shadow-2xl hover:shadow-primary-500/10 transition-all duration-500 border border-slate-200 dark:border-slate-800 hover:border-primary-500/30"
             >
               {/* Glowing Background Accent */}
-              <div className="absolute -inset-0.5 bg-gradient-to-r from-primary-500/0 via-primary-500/0 to-violet-500/0 group-hover:from-primary-500/10 group-hover:via-violet-500/10 group-hover:to-primary-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-xl z-0" />
               
               <h3 className="text-2xl font-bold mb-8 text-slate-800 dark:text-white flex items-center gap-3 relative z-10">
-                <span className="w-8 h-1 rounded-full bg-gradient-to-r from-primary-500 to-violet-500 inline-block" />
+                <span className="w-8 h-1 rounded-full bg-primary-600 inline-block" />
                 {category.title}
               </h3>
               
@@ -125,7 +124,7 @@ const Skills = () => {
                         whileInView={{ width: `${skill.level}%` }}
                         viewport={{ once: true }}
                         transition={{ duration: 1.2, delay: 0.2 + (index * 0.05), ease: "easeOut" }}
-                        className="bg-gradient-to-r from-primary-500 to-violet-500 h-full rounded-full relative overflow-hidden"
+                        className="bg-primary-600 h-full rounded-full relative overflow-hidden"
                       >
                         {/* Shimmer Effect */}
                         <div className="absolute top-0 left-0 w-full h-full bg-white/20 -skew-x-12 -translate-x-full group-hover/skill:animate-[shimmer_1.5s_infinite]" />

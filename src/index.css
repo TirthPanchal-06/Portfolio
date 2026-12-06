@@ -3,19 +3,20 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-sans: system-ui, sans-serif;
   
-  --color-primary-50: #eff6ff;
-  --color-primary-100: #dbeafe;
-  --color-primary-200: #bfdbfe;
-  --color-primary-300: #93c5fd;
-  --color-primary-400: #60a5fa;
-  --color-primary-500: #3b82f6;
-  --color-primary-600: #2563eb;
-  --color-primary-700: #1d4ed8;
-  --color-primary-800: #1e40af;
-  --color-primary-900: #1e3a8a;
-  --color-primary-950: #172554;
+  --color-primary-50: #edf6f1;
+  --color-primary-100: #d7ebe0;
+  --color-primary-200: #b2d8c4;
+  --color-primary-300: #91c5ac;
+  --color-primary-400: #66ab8a;
+  --color-primary-500: #428c6b;
+  --color-primary-600: #327454;
+  --color-primary-700: #285e46;
+  --color-primary-800: #214d39;
+  --color-primary-900: #193d2d;
+  --color-primary-950: #10291e;
 
   --color-dark-bg: #0f172a;
   --color-dark-card: #1e293b;
@@ -25,23 +26,31 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
   }
   
   body {
-    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-50 antialiased selection:bg-primary-500/30;
+    @apply bg-[#f8f7f3] text-[#1e2522] dark:bg-[#191d1b] dark:text-[#f5f3ec] antialiased selection:bg-primary-500/30;
   }
 }
 
 @layer utilities {
-  .glass {
-    @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border border-white/20 dark:border-slate-800/50 shadow-lg;
+  .site-nav {
+    @apply border-b border-slate-200 bg-[#f8f7f3] dark:border-slate-800 dark:bg-[#191d1b];
   }
-  
-  .glass-card {
-    @apply bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm border border-slate-200 dark:border-slate-700 shadow-xl rounded-2xl;
+
+  .surface {
+    @apply rounded-lg border border-slate-200 bg-white dark:border-slate-800 dark:bg-[#202622];
   }
-  
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-600 to-violet-600 dark:from-primary-400 dark:to-violet-400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }

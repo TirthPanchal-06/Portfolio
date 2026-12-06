@@ -18,7 +18,7 @@ const certificatesData = [
 
 const Certifications = () => {
   return (
-    <section className="py-20 bg-slate-50 dark:bg-slate-950">
+    <section className="py-16 md:py-20">
       <div className="container mx-auto px-6 md:px-12">
         <SectionTitle 
           title="Licenses & Certifications" 
@@ -33,9 +33,9 @@ const Certifications = () => {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: (index % 4) * 0.1 }}
-              className="glass-card flex flex-col overflow-hidden group hover:shadow-primary-500/10 hover:-translate-y-1 transition-all duration-300"
+              className="surface flex flex-col overflow-hidden group hover:shadow-primary-500/10 hover:-translate-y-1 transition-all duration-300"
             >
-              <div className="h-32 bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900 flex items-center justify-center border-b border-slate-200 dark:border-slate-700 relative overflow-hidden">
+              <div className="h-32 bg-slate-100 dark:bg-slate-800 flex items-center justify-center border-b border-slate-200 dark:border-slate-700 relative overflow-hidden">
                 <div className="absolute inset-0 bg-primary-500/5 group-hover:bg-primary-500/10 transition-colors" />
                 {cert.type === 'img' ? (
                   <img src={`/certificate/${cert.filename}`} alt={cert.name} className="h-full w-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />

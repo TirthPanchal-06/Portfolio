@@ -1,4 +1,3 @@
-import { AlignCenter, Heart } from 'lucide-react';
 import { FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
 
 const Footer = () => {
@@ -9,23 +8,20 @@ const Footer = () => {
       <div className="container mx-auto px-6 md:px-12 py-12">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-center md:text-left">
-            <a href="#home" className="text-2xl font-bold text-gradient inline-block mb-2">
-              Portfolio.
+            <a href="#home" className="text-2xl font-bold text-primary-700 dark:text-primary-300 inline-block mb-2">
+              Tirth Panchal
             </a>
-            <p className="text-slate-500 dark:text-slate-400 text-sm">
-              Building digital experiences that matter.
-            </p>
           </div>
 
           <div className="flex items-center gap-4">
             <SocialLink href="https://github.com/TirthPanchal-06" icon={<FaGithub size={20} />} />
-            <SocialLink href="http://www.linkedin.com/in/tirth-panchal0644" icon={<FaLinkedin size={20} />} />
+            <SocialLink href="https://www.linkedin.com/in/tirth-panchal0644" icon={<FaLinkedin size={20} />} />
             <SocialLink href="https://x.com/PanchalTirth12" icon={<FaTwitter size={20} />} />
           </div>
         </div>
 
         <div className="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800/50 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-slate-500 dark:text-slate-400 text-sm" style={{ marginLeft: "450px" }}>
+          <p className="text-slate-500 dark:text-slate-400 text-sm">
             © {currentYear} Tirth Panchal. All rights reserved.
           </p>
         </div>

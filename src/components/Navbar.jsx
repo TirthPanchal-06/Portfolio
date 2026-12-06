@@ -1,42 +1,32 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Moon, Sun } from 'lucide-react';
 
 const navLinks = [
-  { name: 'Home', href: '#home' },
+  { name: 'Projects', href: '#projects' },
   { name: 'About', href: '#about' },
   { name: 'Skills', href: '#skills' },
   { name: 'Education', href: '#education' },
-  { name: 'Projects', href: '#projects' },
   { name: 'Contact', href: '#contact' },
 ];
 
 const Navbar = ({ darkMode, toggleDarkMode }) => {
-  const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   return (
-    <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'glass py-3' : 'bg-transparent py-5'}`}>
+    <nav aria-label="Main navigation" className="site-nav fixed top-0 z-50 w-full py-3">
       <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
         <motion.a 
           href="#home"
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
-          className="text-2xl font-bold text-gradient tracking-tight"
+          className="text-2xl font-bold text-primary-700 dark:text-primary-300 tracking-tight"
         >
-          Portfolio.
+          Tirth Panchal
         </motion.a>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center space-x-8">
+        <div className="hidden lg:flex items-center gap-6">
           {navLinks.map((link, index) => (
             <motion.a
               key={link.name}
@@ -54,6 +44,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.6 }}
             onClick={toggleDarkMode}
+            aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
             className="p-2 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors"
           >
             {darkMode ? <Sun size={20} /> : <Moon size={20} />}
@@ -61,15 +52,18 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
         </div>
 
         {/* Mobile Nav Toggle */}
-        <div className="md:hidden flex items-center space-x-4">
+        <div className="lg:hidden flex items-center space-x-4">
           <button
             onClick={toggleDarkMode}
+            aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
             className="p-2 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200"
           >
             {darkMode ? <Sun size={20} /> : <Moon size={20} />}
           </button>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileMenuOpen}
             className="text-slate-800 dark:text-slate-200"
           >
             {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
@@ -84,7 +78,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass absolute top-full left-0 w-full border-t border-slate-200 dark:border-slate-800"
+            className="lg:hidden site-nav absolute top-full left-0 w-full border-t border-slate-200 dark:border-slate-800"
           >
             <div className="flex flex-col px-6 py-4 space-y-4">
               {navLinks.map((link) => (
