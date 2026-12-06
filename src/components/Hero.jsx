@@ -23,8 +23,33 @@ const Hero = () => (
         </div>
         <p className="mt-6 text-sm text-slate-600 dark:text-slate-400">Open to internships and developer roles</p>
       </div>
-      <figure className="w-full max-w-xs justify-self-start border border-slate-200 bg-white p-2 md:justify-self-end dark:border-slate-800 dark:bg-slate-900">
-        <img src="/certificate/logoimage.jpeg" alt="Tirth Panchal" className="aspect-[4/5] w-full object-cover" fetchPriority="high" />
+      <figure className="group relative isolate mr-3 mb-3 w-[calc(100%-0.75rem)] max-w-sm justify-self-center md:justify-self-end">
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 translate-x-3 translate-y-3 rounded-[2.25rem_0.75rem_2.25rem_0.75rem] border border-primary-600/50 bg-primary-100 dark:border-primary-400/50 dark:bg-primary-950"
+        />
+        <div className="overflow-hidden rounded-[2.25rem_0.75rem_2.25rem_0.75rem] bg-primary-950 ring-1 ring-inset ring-white/15">
+          <img
+            src="/certificate/logoimage.jpeg"
+            alt="Tirth Panchal"
+            width={720}
+            height={630}
+            fetchPriority="high"
+            className="aspect-[5/6] w-full object-cover object-[48%_35%] saturate-[0.85] contrast-[1.04] motion-safe:transition-[transform,filter] motion-safe:duration-500 motion-safe:ease-out [@media(hover:hover)]:group-hover:saturate-100 motion-safe:[@media(hover:hover)]:group-hover:scale-[1.04]"
+          />
+        </div>
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 rounded-b-[2.25rem_0.75rem] bg-gradient-to-t from-primary-950/50 to-transparent"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute right-3.5 top-3.5 size-8 border-r border-t border-white/75"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute bottom-3.5 left-3.5 size-8 border-b border-l border-white/75"
+        />
       </figure>
     </div>
   </section>
