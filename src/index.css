@@ -6,21 +6,24 @@
   --font-serif: Georgia, serif;
   --font-sans: system-ui, sans-serif;
   
-  --color-primary-50: #edf6f1;
-  --color-primary-100: #d7ebe0;
-  --color-primary-200: #b2d8c4;
-  --color-primary-300: #91c5ac;
-  --color-primary-400: #66ab8a;
-  --color-primary-500: #428c6b;
-  --color-primary-600: #327454;
-  --color-primary-700: #285e46;
-  --color-primary-800: #214d39;
-  --color-primary-900: #193d2d;
-  --color-primary-950: #10291e;
+  --color-primary-50: #eff6fb;
+  --color-primary-100: #e7ecef;
+  --color-primary-200: #cce1ef;
+  --color-primary-300: #a3cef1;
+  --color-primary-400: #80b4d6;
+  --color-primary-500: #6096ba;
+  --color-primary-600: #41799f;
+  --color-primary-700: #274c77;
+  --color-primary-800: #1e3e62;
+  --color-primary-900: #182e48;
+  --color-primary-950: #132338;
 
-  --color-dark-bg: #0f172a;
-  --color-dark-card: #1e293b;
-  --color-dark-border: #334155;
+  --color-canvas: #e7ecef;
+  --color-canvas-dark: #111d2b;
+  --color-ink: #192d43;
+  --color-ink-light: #eef5fa;
+  --color-panel-dark: #1a2b3e;
+  --color-serene-gray: #8b8c89;
 }
 
 @layer base {
@@ -35,17 +38,17 @@
   }
   
   body {
-    @apply bg-[#f8f7f3] text-[#1e2522] dark:bg-[#191d1b] dark:text-[#f5f3ec] antialiased selection:bg-primary-500/30;
+    @apply bg-canvas text-ink dark:bg-canvas-dark dark:text-ink-light antialiased selection:bg-primary-500/30;
   }
 }
 
 @layer utilities {
   .site-nav {
-    @apply border-b border-slate-200 bg-[#f8f7f3] dark:border-slate-800 dark:bg-[#191d1b];
+    @apply border-b border-serene-gray/30 bg-canvas dark:border-primary-700/60 dark:bg-canvas-dark;
   }
 
   .surface {
-    @apply rounded-lg border border-slate-200 bg-white dark:border-slate-800 dark:bg-[#202622];
+    @apply rounded-lg border border-serene-gray/30 bg-white dark:border-primary-700/60 dark:bg-panel-dark;
   }
 }
 

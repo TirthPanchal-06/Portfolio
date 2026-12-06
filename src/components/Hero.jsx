@@ -26,7 +26,7 @@ const Hero = () => (
       <figure className="group relative isolate aspect-square w-full max-w-md justify-self-center md:justify-self-end">
         <div
           aria-hidden="true"
-          className="motion-safe:animate-[portrait-layer-in_800ms_ease-out_100ms_both] absolute inset-y-[9%] right-0 w-[57%] rounded-tl-[48%] rounded-br-[48%] bg-[#6a3546] dark:bg-[#8a5364]"
+          className="motion-safe:animate-[portrait-layer-in_800ms_ease-out_100ms_both] absolute inset-y-[9%] right-0 w-[57%] rounded-tl-[48%] rounded-br-[48%] bg-primary-700 dark:bg-primary-500"
         />
         <div
           aria-hidden="true"
@@ -36,7 +36,7 @@ const Hero = () => (
           aria-hidden="true"
           className="motion-safe:animate-[portrait-detail-in_650ms_ease-out_300ms_both] absolute left-[2%] top-[1%] aspect-square w-[82%] rounded-full border border-primary-700/60 dark:border-primary-300/70"
         />
-        <div className="motion-safe:animate-[portrait-photo-in_950ms_cubic-bezier(0.22,1,0.36,1)_both] absolute left-[7%] top-[6%] aspect-square w-[82%] overflow-hidden rounded-full bg-[#3b2928] ring-4 ring-[#f8f7f3] dark:ring-[#191d1b]">
+        <div className="motion-safe:animate-[portrait-photo-in_950ms_cubic-bezier(0.22,1,0.36,1)_both] absolute left-[7%] top-[6%] aspect-square w-[82%] overflow-hidden rounded-full bg-primary-950 ring-4 ring-canvas dark:ring-canvas-dark">
           <img
             src="/certificate/logoimage.jpeg"
             alt="Tirth Panchal"
@@ -48,11 +48,11 @@ const Hero = () => (
         </div>
         <div
           aria-hidden="true"
-          className="motion-safe:animate-[portrait-detail-in_650ms_ease-out_520ms_both] absolute bottom-[13%] right-[4%] aspect-square w-[15%] rounded-full border border-[#f1d8bd]"
+          className="motion-safe:animate-[portrait-detail-in_650ms_ease-out_520ms_both] absolute bottom-[13%] right-[4%] aspect-square w-[15%] rounded-full border border-primary-300 dark:border-primary-50"
         />
         <div
           aria-hidden="true"
-          className="motion-safe:animate-[portrait-detail-in_650ms_ease-out_580ms_both] absolute bottom-[18.5%] right-[9.5%] aspect-square w-[4%] rounded-full bg-[#f1d8bd]"
+          className="motion-safe:animate-[portrait-detail-in_650ms_ease-out_580ms_both] absolute bottom-[18.5%] right-[9.5%] aspect-square w-[4%] rounded-full bg-primary-300 dark:bg-primary-50"
         />
       </figure>
     </div>
