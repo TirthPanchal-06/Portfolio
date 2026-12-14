@@ -1,4 +1,4 @@
-import { Building2, CarFront, Receipt } from 'lucide-react';
+import { Building2, Receipt } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 import SectionTitle from './ui/SectionTitle';
 
@@ -30,13 +30,6 @@ const projects = [
     stack: 'Flutter · Dart · Firebase',
     repo: 'BillFlow',
     icon: Receipt,
-  },
-  {
-    title: 'Car Maintenance System',
-    description: 'Bookings, service records, and invoicing for repair shops.',
-    stack: 'Django · PostgreSQL · Bootstrap',
-    repo: 'CarMaintenanceSystem',
-    icon: CarFront,
   },
 ];
 
